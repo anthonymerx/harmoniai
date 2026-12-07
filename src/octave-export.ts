@@ -83,7 +83,7 @@ export async function octaveReading(state: OctaveState, signal?: AbortSignal): P
     verified(`${import.meta.env.BASE_URL}${FONT_NOTICE.path}`, FONT_NOTICE.sha256, signal),
     verified(
       `${import.meta.env.BASE_URL}LICENSE.txt`,
-      "5cf6bbfcc5bb6d102fc82c4ee16aece1666b246847761514a49561db110f3d92",
+      "a6e75a4aabc479d588b9cf82b05717e0f3f2a629b9dce821e9256b285ddb2faa",
       signal,
     ),
   ]);
