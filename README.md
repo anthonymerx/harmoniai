@@ -3,7 +3,7 @@
 **Hear the seven Greek octave species, read Cleonides' Greek for each, and see how their regional names moved. A second page runs Bharata's two-vīṇā demonstration of the twenty-two śrutis from the Sanskrit.**
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-6b2a62)](LICENSE)
-[![Live site](https://img.shields.io/badge/live-antonsoo.github.io%2Fharmoniai-8a6418)](https://antonsoo.github.io/harmoniai/)
+[![Live site](https://img.shields.io/badge/live-anthonymerx.github.io%2Fharmoniai-8a6418)](https://anthonymerx.github.io/harmoniai/)
 
 ![A named Greek string, its inspected frequency and Cleonides’ Hypophrygian span](docs/review/edition-audit/model-steps.png)
 
@@ -19,11 +19,11 @@ string as the Greeks did, and lets you pluck them. Choose one of Cleonides' seve
 octaves to see where it sits, hear it, read his sentence for it, and see what it is
 called now.
 
-**[Open it](https://antonsoo.github.io/harmoniai/)**
+**[Open it](https://anthonymerx.github.io/harmoniai/)**
 
 ## Which Dorian?
 
-[Compare the two meanings from one starting pitch](https://antonsoo.github.io/harmoniai/compare.html).
+[Compare the two meanings from one starting pitch](https://anthonymerx.github.io/harmoniai/compare.html).
 Greek Dorian and modern Dorian differ at degrees 2 and 6. Play each degree alone,
 then switch to the same interval order: Greek Dorian and modern Phrygian agree.
 The experiment also covers Phrygian, Lydian and Mixolydian, with the starting pitch
@@ -170,7 +170,7 @@ What the model shows:
   this: Bel's analysis allows unequal lowerings. One pure-fourth/fifth preparation
   uses successive moves of 21.506, 90.225, 70.672 and 21.506 cents, preserving the same
   meetings. The page compares both cumulative sequences, plays their fifths with
-  sine tones, and links to [Pyknon's operable alternative](https://antonsoo.github.io/pyknon/vina.html).
+  sine tones, and links to [Pyknon's operable alternative](https://anthonymerx.github.io/pyknon/vina.html).
 - **The seven ṣaḍja-grāma mūrcchanās are Cleonides' seven octave species.** Counting
   only tones and half-tones, Bharata's list (from ṣaḍja, niṣāda, dhaivata, … down to
   ṛṣabha) gives Phrygian, Lydian, Mixolydian, Hypodorian, Hypophrygian, Hypolydian and
@@ -254,7 +254,7 @@ Tests (`npm test`, 27):
 ## Run it
 
 ```sh
-git clone https://github.com/antonsoo/harmoniai.git && cd harmoniai
+git clone https://github.com/anthonymerx/harmoniai.git && cd harmoniai
 npm ci
 npm run dev        # http://127.0.0.1:4413/harmoniai/
 ```
@@ -294,16 +294,16 @@ connection; external Sanskrit scans and scholarly links remain online resources.
 
 ## Related
 
-[Pyknon](https://github.com/antonsoo/pyknon) hears the enharmonic tetrachord and reads
-Greek notation. [Grāma](https://github.com/antonsoo/grama) works through the single
+[Pyknon](https://github.com/anthonymerx/pyknon) hears the enharmonic tetrachord and reads
+Greek notation. [Grāma](https://github.com/anthonymerx/grama) works through the single
 pañcama-lowering and the count verses from Grosset's pages, and leaves the two-vīṇā
-demonstration aside as doubtful. [Sammû](https://github.com/antonsoo/sammu) follows a
-Babylonian retuning procedure through seven named tunings. [Embater](https://github.com/antonsoo/embater) does for ancient
+demonstration aside as doubtful. [Sammû](https://github.com/anthonymerx/sammu) follows a
+Babylonian retuning procedure through seven named tunings. [Embater](https://github.com/anthonymerx/embater) does for ancient
 buildings what this does for scales.
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`58192e5`](https://github.com/antonsoo/harmoniai/tree/58192e5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`58192e5`](https://github.com/anthonymerx/harmoniai/tree/58192e5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Code: [PolyForm Noncommercial 1.0.0](LICENSE). Fonts: SIL Open Font License (`src/fonts/LICENSE.txt`). Quoted
 Greek and Sanskrit texts are from public-domain editions or Perseus (CC BY-SA 3.0 US); see

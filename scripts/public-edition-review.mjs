@@ -6,7 +6,7 @@ import { pathToFileURL } from "node:url";
 import { chromium, firefox } from "playwright";
 import { snapshotBuild } from "./review-server.mjs";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/harmoniai/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/harmoniai/";
 const output = resolve(process.argv[3] ?? "/tmp/harmoniai-public-edition");
 await mkdir(output, { recursive: true });
 const build = await snapshotBuild(process.argv[4] ?? "dist");
