@@ -72,7 +72,7 @@ export async function illustratedReading(
     verified(`${import.meta.env.BASE_URL}${FONT_NOTICE.path}`, FONT_NOTICE.sha256, signal),
     verified(
       `${import.meta.env.BASE_URL}LICENSE.txt`,
-      "a6e75a4aabc479d588b9cf82b05717e0f3f2a629b9dce821e9256b285ddb2faa",
+      "5439e4de10e06e57a904cb370cf612a25731cef133b9daa0f239d174d69427ad",
       signal,
     ),
   ]);
@@ -86,5 +86,5 @@ export async function illustratedReading(
   ${degreeTable(state, false)}<h2>Read Cleonides</h2>${reading(state).replace("<details>", "<details open>")}
   <p class="download-note">This file includes the sound, all three complete source pages and four font subsets. It opens offline without scripts. External links need a connection. <a href="https://anthonymerx.github.io/harmoniai/compare.html?${esc(comparisonQuery(state))}#listen">Reopen this comparison in Harmoniai</a>.</p>
   ${plates.map((p) => `<figure class="source"><figcaption>Cleonides, Jan 1895, printed p. ${p.page}. Complete page, public domain. <a href="${p.url}">Internet Archive image</a>.</figcaption><img src="${p.data}" alt="Complete printed page ${p.page} of Jan's 1895 edition of Cleonides"></figure>`).join("")}
-  <h2>Credits and license</h2><p>Greek from K. von Jan, <i>Musici scriptores Graeci</i> (Leipzig: Teubner, 1895), pp. 197–199, public domain. Initial capitalization, apostrophes and punctuation normalized; omissions marked. English and diagrams are new, licensed under PolyForm Noncommercial, © 2026 Anthony Mercer. Translations have not had independent philological review. Modern interval orders referenced to <i>Steps to Music Theory</i>, §11.1; no scores or recordings copied.</p><details open><summary>PolyForm Noncommercial license</summary><pre>${esc(new TextDecoder().decode(codeLicense))}</pre></details><details open><summary>Included font licenses</summary><pre>${esc(new TextDecoder().decode(license))}</pre></details></html>`;
+  <h2>Credits and license</h2><p>Greek from K. von Jan, <i>Musici scriptores Graeci</i> (Leipzig: Teubner, 1895), pp. 197–199, public domain. Initial capitalization, apostrophes and punctuation normalized; omissions marked. English and diagrams are new, licensed under PolyForm Noncommercial, © 2026-2027 Anthony Mercer. Translations have not had independent philological review. Modern interval orders referenced to <i>Steps to Music Theory</i>, §11.1; no scores or recordings copied.</p><details open><summary>PolyForm Noncommercial license</summary><pre>${esc(new TextDecoder().decode(codeLicense))}</pre></details><details open><summary>Included font licenses</summary><pre>${esc(new TextDecoder().decode(license))}</pre></details></html>`;
 }
